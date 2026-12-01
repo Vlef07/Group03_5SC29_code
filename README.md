@@ -22,6 +22,7 @@ Suggestions for exploring and analysing the data
 3)  Compare periods of heavy load, light load and rest.
 4)  Explore how quickly voltage responds to a change in current.
 5)  Try estimating charge removed by integrating current over time.
-Techniques you could try
+   
+**Techniques you could try**
 Use averaging to summarise the voltage response to comparable current steps. Use numerical integration of current to estimate charge removed.
 You can also explore the data in a different way or pursue another analysis. It is up to you.
