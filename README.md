@@ -1,3 +1,5 @@
+Possible project approach: https://claude.ai/artifact/LnFdWfjgLcbzmMj2BxUKRx
+
 # Project description
 
 Analyse the assigned dataset using as many of the tools presented in the course as possible (e.g., characterization of the data as stochastic processes, correlation and spectral analysis, linear filtering and ARMA modelling, estimation, optimal and Kalman filtering), based on the theoretical and practical knowledge acquired during lectures, tutorials, and self-study.
